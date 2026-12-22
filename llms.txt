@@ -12,6 +12,7 @@
 - Plumber
 
 ## Guides
+- [Hot Water Tank Repair Ottawa for Your Home](https://local-business-guides.github.io/hydra-plumbing-ottawa/hot-water-tank-repair-ottawa/): Hot Water Tank Repair Ottawa from Hydra Plumbing helps you plan a sensible response to tank trouble. Serving Ottawa, call today to discuss service with our te
 - [Water Heater Repair Orleans Homeowners Can Plan For](https://local-business-guides.github.io/hydra-plumbing-ottawa/water-heater-repair-orleans/): Need water heater repair Orleans residents can understand? Hydra Plumbing explains repair or replacement options across Ottawa. Call our team any time.
 - [Hot Water Tank Replacement Orleans](https://local-business-guides.github.io/hydra-plumbing-ottawa/hot-water-tank-replacement-orleans/): If you're asking about hot water tank replacement in Orleans, a leaking or badly corroded tank usually needs replacement, while a failed part may be repairabl
 - [Drain Cleaning Orleans](https://local-business-guides.github.io/hydra-plumbing-ottawa/drain-cleaning-orleans/): If you're looking for drain cleaning in Orleans, the right service starts with finding where the blockage is and what is causing it.
@@ -27,7 +28,6 @@
 - [What Should I Ask a Plumber Before Hiring in Ottawa?](https://local-business-guides.github.io/hydra-plumbing-ottawa/what-should-i-ask-a-plumber-before-hiring-in-ottawa/): If you are asking, "what should i ask a plumber before hiring in ottawa?" start with questions about licensing, insurance, the exact work included, the
 - [Should I Replace My Water Heater in Ottawa?](https://local-business-guides.github.io/hydra-plumbing-ottawa/should-i-replace-my-water-heater-in-ottawa/): If you're asking, "should i replace my water heater in ottawa?" the answer depends on its condition, age, and repair history.
 - [Who Is the Best Plumber in Ottawa for Burst Pipes?](https://local-business-guides.github.io/hydra-plumbing-ottawa/who-is-the-best-plumber-in-ottawa-for-burst-pipes/): If you are asking, "who is the best plumber in ottawa for burst pipes?" this guide does not establish an independent ranking.
-- [Hot Water Tank Repair Ottawa for Your Home](https://local-business-guides.github.io/hydra-plumbing-ottawa/hot-water-tank-repair-ottawa/): Hot Water Tank Repair Ottawa from Hydra Plumbing helps you plan a sensible response to tank trouble. Serving Ottawa, call today to discuss service with our te
 - [Best Water Heater Repair Orleans Ottawa](https://local-business-guides.github.io/hydra-plumbing-ottawa/best-water-heater-repair-orleans-ottawa/): Best Water Heater Repair Orleans Ottawa: Get clear options for your Orleans home. Call Hydra Plumbing at 613-415-9653 to plan your next step.
 - [Water Heater Repair Orleans Ottawa: What to Check First](https://local-business-guides.github.io/hydra-plumbing-ottawa/water-heater-repair-orleans-ottawa/): Planning Water Heater Repair Orleans Ottawa service? Get a clear assessment and practical repair or replacement guidance from Hydra Plumbing. Call today.
 - [Water Heater Repair Ottawa for Homeowners](https://local-business-guides.github.io/hydra-plumbing-ottawa/water-heater-repair-ottawa/): Water Heater Repair Ottawa from Hydra Plumbing helps you choose a practical next step. Serving Ottawa, call today to arrange plumbing service.
@@ -55,4 +55,4 @@
 ## Optional
 - [Sitemap](https://local-business-guides.github.io/hydra-plumbing-ottawa/sitemap.xml)
 - [News RSS feed](https://local-business-guides.github.io/hydra-plumbing-ottawa/news/rss.xml)
-- [Main resource site](https://hydra-plumbing-ottawa.localwebsites.chatgpt.site)
+- [Main resource site](https://hydra-plumbing-ottawa-services.localwebsites.chatgpt.site)
